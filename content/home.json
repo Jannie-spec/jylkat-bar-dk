@@ -27,10 +27,10 @@
    "sv": "GUDHJEM HAMN · BORNHOLM"
   },
   "h1": {
-   "da": "Jylkat – bar i Gudhjem med havudsigt",
-   "en": "A bar in Gudhjem with drinks and sea views",
-   "de": "Bar in Gudhjem mit Drinks und Meerblick",
-   "sv": "Jylkat – bar i Gudhjem med havsutsikt"
+   "da": "Jylkat – bar & spisested i Gudhjem med havudsigt",
+   "en": "Bar & restaurant in Gudhjem with sea views",
+   "de": "Bar & Restaurant in Gudhjem mit Meerblick",
+   "sv": "Jylkat – bar & matställe i Gudhjem med havsutsikt"
   },
   "text": {
    "da": "Jylkat ligger ved Gudhjem Havn med udsigt over vandet. Kom forbi til cocktails, gode vine, lokale øl og lidt lækkert at spise, mens solen går ned over Gudhjem.",
@@ -121,20 +121,6 @@
    },
    {
     "h3": {
-     "da": "Julemusikbingo lørdag 28. november, 12. og 19. december kl. 17",
-     "en": "Christmas music bingo Saturday 28 November, 12 and 19 December at 5 pm",
-     "de": "Weihnachtliches Musikbingo am Samstag, 28. November, 12. und 19. Dezember um 17 Uhr",
-     "sv": "Julmusikbingo lördag 28 november, 12 och 19 december kl. 17"
-    },
-    "p": {
-     "da": "Syng med på julehits og spil med i teltet på havnen. Det er gratis at være med, og der er præmier. Book gerne bord.",
-     "en": "Sing along to Christmas hits and play along in the tent by the harbour. It's free to join, and there are prizes. Booking a table is a good idea.",
-     "de": "Singen Sie Weihnachtshits mit und spielen Sie mit im Zelt am Hafen. Die Teilnahme ist kostenlos, und es gibt Preise. Am besten reservieren Sie einen Tisch.",
-     "sv": "Sjung med i julhitsen och spela med i tältet vid hamnen. Det är gratis att vara med, och det finns priser. Boka gärna bord."
-    }
-   },
-   {
-    "h3": {
      "da": "Julemusikquiz lørdag 5. december kl. 17",
      "en": "Christmas music quiz Saturday 5 December at 5 pm",
      "de": "Weihnachts-Musikquiz am Samstag, 5. Dezember um 17 Uhr",
@@ -145,6 +131,20 @@
      "en": "During Christmas in Gudhjem, we're holding a Christmas music quiz at Jylkat. It's free to join, and there are great prizes.",
      "de": "Während Weihnachten in Gudhjem veranstalten wir bei Jylkat ein Weihnachts-Musikquiz. Die Teilnahme ist kostenlos, und es gibt tolle Preise.",
      "sv": "Under julen i Gudhjem håller vi julmusikquiz på Jylkat. Det är gratis att vara med, och det finns fina priser."
+    }
+   },
+   {
+    "h3": {
+     "da": "Julemusikbingo lørdag 12. og 19. december kl. 17",
+     "en": "Christmas music bingo Saturday 12 and 19 December at 5 pm",
+     "de": "Weihnachtliches Musikbingo am Samstag, 12. und 19. Dezember um 17 Uhr",
+     "sv": "Julmusikbingo lördag 12 och 19 december kl. 17"
+    },
+    "p": {
+     "da": "Syng med på julehits og spil med i teltet på havnen. Det er gratis at være med, og der er præmier. Book gerne bord.",
+     "en": "Sing along to Christmas hits and play along in the tent by the harbour. It's free to join, and there are prizes. Booking a table is a good idea.",
+     "de": "Singen Sie Weihnachtshits mit und spielen Sie mit im Zelt am Hafen. Die Teilnahme ist kostenlos, und es gibt Preise. Am besten reservieren Sie einen Tisch.",
+     "sv": "Sjung med i julhitsen och spela med i tältet vid hamnen. Det är gratis att vara med, och det finns priser. Boka gärna bord."
     }
    }
   ],

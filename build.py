@@ -190,7 +190,7 @@ def home(lang):
     rv = H['reviews']
     ab = H['about']
     body = f'''<section class="hero"><img class="bg" src="{img(h['img'])}" alt="{e(t(h['alt'], lang))}" fetchpriority="high">
-<div class="wrap"><img class="logo" src="{img(COMMON['logo'])}" alt="" width="96" height="96">
+<div class="wrap"><img class="logo" src="{img(COMMON['logo'])}" alt="{e(t(COMMON['hero_logo_alt'], lang))}" width="96" height="96">
 <p class="kicker">{e(t(h['kicker'], lang))}</p><h1>{e(t(h['h1'], lang))}</h1><p>{e(t(h['text'], lang))}</p>
 <div class="btns"><a class="btn" href="{href(lang, 'bordbestilling')}">{e(t(h['btn1'], lang))}</a><a class="btn ghost" href="{href(lang, 'menukort')}">{e(t(h['btn2'], lang))}</a></div></div></section>{JK_BANNER if lang == 'da' else ''}
 <section class="sec center"><div class="wrap narrow"><p class="kicker">{e(t(H['notice']['kicker'], lang))}</p><h2>{e(t(H['notice']['h2'], lang))}</h2>

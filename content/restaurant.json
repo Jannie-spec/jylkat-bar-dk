@@ -1,23 +1,23 @@
 {
  "slug": "restaurant-gudhjem",
  "title": "Restaurant i Gudhjem ved havnen | Jylkat bar & spisested",
- "desc": "Jylkat er bar og spisested ved Gudhjem Havn på Bornholm. Frokost og aftensmad med hummerdog, Jyldog, roserejer og lokale øl, i solen om sommeren og i et lunt telt ved havet resten af året.",
+ "desc": "Jylkat er bar og spisested ved Gudhjem Havn på Bornholm. Frokost og aftensmad med Jyldog, Jyledog, roserejer og lokale øl, i solen om sommeren og i et lunt telt ved havet resten af året.",
  "kicker": "BAR & SPISESTED · GUDHJEM HAVN",
  "h1": "Restaurant og spisested ved Gudhjem Havn",
- "lead": "Spis hummerdog og bornholmske retter i vores lune telt ved havet i Gudhjem, med udsigt til bølgerne ved molen. Frokost og aftensmad, lokale øl, vin og cocktails.",
+ "lead": "Spis Jyldog, roserejer og bornholmske retter i vores lune telt ved havet i Gudhjem, med udsigt til bølgerne ved molen. Frokost og aftensmad, lokale øl, vin og cocktails.",
  "hero": "/media/2026/10/jylkat-telt-efteraar1.jpg",
  "hero_alt": "Jylkats telt ved Gudhjem Havn med udsigt til havet",
  "intro_h2": "Frokost og aftensmad i Gudhjem",
  "intro_ps": [
   "Jylkat ligger ved havnen i Gudhjem, i samme gård som Skt. Jørgens Gaard, et af hotellerne under Klippen Hotel. Vi serverer mad hele dagen, fra frokost til aftensmad, og du kan sagtens komme forbi til en enkelt ret og et glas vin eller blive siddende hele aftenen.",
-  "Vi bruger gode råvarer fra øen og omegnen: pølser fra Bornholmer Slagteren, sennep fra Smedens, kryddersild fra Christiansø, øl fra Svaneke, saft fra Bornholms Mosteri og cocktails med spiritus fra Wild Distillery. Vores kendteste ret er hummerdoggen med hummerhaler i blødt briochebrød, og ved siden af den står Jyldog, vores gourmethotdog."
+  "Vi bruger gode råvarer fra øen og omegnen: pølser fra Bornholmer Slagteren, sennep fra Smedens, kryddersild fra Christiansø, øl fra Svaneke, saft fra Bornholms Mosteri og cocktails med spiritus fra Wild Distillery. Vores kendteste ret er hummerdoggen med hummerhaler i blødt briochebrød, og ved siden af den står Jyldog, vores gourmethotdog. Hummerhalerne er lige nu udsolgt hos producenten, så i december serverer vi i stedet Jyledog med confiteret and."
  ],
  "food_h2": "Det kan du spise hos os",
  "food_p": "Menuen skifter med sæsonen. Her er et udpluk af retterne lige nu. Alle retter kan også fås som take-away.",
  "food_n": 5,
  "food_btn": "Se hele menukortet",
  "xmas_h2": "Juleanretning i juleteltet",
- "xmas_p": "Frem til 20. december serverer vi juleanretning alle dage for 375 kr. pr. kuvert, med kryddersild fra Christiansø, hummersalat, røget laks, roastbeef, julemedister og Jyledog med confiteret and. Skal I være flere, kan I også holde julefrokost hos os.",
+ "xmas_p": "Frem til 20. december serverer vi juleanretning alle dage for 375 kr. pr. kuvert, med kryddersild fra Christiansø, skaldyrssalat, røget laks, roastbeef, julemedister og Jyledog med confiteret and. Skal I være flere, kan I også holde julefrokost hos os.",
  "xmas_btn": "Læs om julefrokost",
  "tent_h2": "Lunt inde i teltet, tæt på havet",
  "tent_ps": [
@@ -63,8 +63,8 @@
   ]
  ],
  "footer_link": "Restaurant i Gudhjem",
- "food_img": "/media/2026/09/hummer20hotdog206.0-scaled.jpg",
- "food_alt": "Hummerdog med hummerhaler, dild og citron hos Jylkat i Gudhjem",
+ "food_img": "/media/2026/09/Jyldog-scaled.jpeg",
+ "food_alt": "Jyldog med syltede rødløg hos Jylkat i Gudhjem",
  "winter_h2": "Vinterpause til 19. marts",
  "winter_p": "Efter juleteltet holder Jylkat vinterpause. Vi åbner igen fredag den 19. marts 2027 og har derefter åbent alle dage til frokost og aftensmad. Skal I holde et arrangement i vinterperioden, så skriv til os, så finder vi en løsning."
 }

@@ -7,10 +7,10 @@
   "sv": "Meny | Jylkat Bar i Gudhjem på Bornholm"
  },
  "desc": {
-  "da": "Se menukortet hos Jylkat i Gudhjem: hummerdog, roserejer, små retter, cocktails, vin og lokale bornholmske øl. Alle retter kan også fås som take-away.",
-  "en": "See the menu at Jylkat in Gudhjem: lobster dog, rose prawns, small plates, cocktails, wine and local Bornholm beers. All dishes are also available to take away.",
-  "de": "Die Speisekarte von Jylkat in Gudhjem: Hummer-Hotdog, Garnelen, kleine Gerichte, Cocktails, Wein und lokale Biere von Bornholm. Alle Gerichte auch zum Mitnehmen.",
-  "sv": "Se menyn hos Jylkat i Gudhjem: hummerdog, räkor, små rätter, cocktails, vin och lokal öl från Bornholm. Alla rätter finns också som take-away."
+  "da": "Se menukortet hos Jylkat i Gudhjem: Jyledog, roserejer, små retter, cocktails, vin og lokale bornholmske øl. Alle retter kan også fås som take-away.",
+  "en": "See the menu at Jylkat in Gudhjem: Jyledog, rose prawns, small plates, cocktails, wine and local Bornholm beers. All dishes are also available to take away.",
+  "de": "Die Speisekarte von Jylkat in Gudhjem: Jyledog, Garnelen, kleine Gerichte, Cocktails, Wein und lokale Biere von Bornholm. Alle Gerichte auch zum Mitnehmen.",
+  "sv": "Se menyn hos Jylkat i Gudhjem: Jyledog, räkor, små rätter, cocktails, vin och lokal öl från Bornholm. Alla rätter finns också som take-away."
  },
  "kicker": {
   "da": "MENUKORT",
@@ -57,18 +57,18 @@
  },
  "food": [
   {
-   "price": "145 kr",
+   "price": "125 kr",
    "name": {
-    "da": "Hummerdog",
-    "en": "Lobster dog",
-    "de": "Hummer-Hotdog",
-    "sv": "Hummerdog"
+    "da": "Jyledog",
+    "en": "Jyledog",
+    "de": "Jyledog",
+    "sv": "Jyledog"
    },
    "p": {
-    "da": "Hummerhaler vendt i cremet dressing med grønne asparges og dild, anrettet i blødt briochebrød og toppet med friske urter",
-    "en": "Lobster tails in a creamy dressing with green asparagus and dill, served in a soft brioche bun and topped with fresh herbs",
-    "de": "Hummerschwänze in cremigem Dressing mit grünem Spargel und Dill, in weichem Brioche-Brötchen, mit frischen Kräutern",
-    "sv": "Hummerstjärtar i krämig dressing med grön sparris och dill, serverad i mjukt briochebröd och toppad med färska örter"
+    "da": "Med confiteret and, syltede rødløg, sennepsmayo og brændt sesam",
+    "en": "With confit duck, pickled red onions, mustard mayo and toasted sesame",
+    "de": "Mit konfierter Ente, eingelegten roten Zwiebeln, Senfmayo und geröstetem Sesam",
+    "sv": "Med konfiterad anka, picklad rödlök, senapsmajonnäs och rostad sesam"
    }
   },
   {
@@ -836,10 +836,10 @@
     "sv": "Ruths kryddsill från Christiansø med rödlök"
    },
    {
-    "da": "Hummersalat – hummerhaler i en cremet dressing med dild og grønne asparges",
-    "en": "Lobster salad – lobster tails in a creamy dressing with dill and green asparagus",
-    "de": "Hummersalat – Hummerschwänze in cremigem Dressing mit Dill und grünem Spargel",
-    "sv": "Hummersallad – hummerstjärtar i krämig dressing med dill och grön sparris"
+    "da": "Skaldyrssalat – rejer og krebs i en cremet dressing med dild, bladselleri og grønne asparges",
+    "en": "Seafood salad – prawns and crayfish in a creamy dressing with dill, celery and green asparagus",
+    "de": "Meeresfrüchtesalat – Garnelen und Flusskrebse in cremigem Dressing mit Dill, Staudensellerie und grünem Spargel",
+    "sv": "Skaldjurssallad – räkor och kräftor i krämig dressing med dill, blekselleri och grön sparris"
    },
    {
     "da": "Røget laks med purløg, citron og sprøde radiser",

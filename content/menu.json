@@ -236,7 +236,12 @@
     [
      "Christmas Spritz",
      "115 kr",
-     ""
+     {
+      "da": "Kirsebærlikør, mørk rom, bobler og tørret appelsin",
+      "en": "Cherry liqueur, dark rum, sparkling wine and dried orange",
+      "de": "Kirschlikör, dunkler Rum, Sekt und getrocknete Orange",
+      "sv": "Körsbärslikör, mörk rom, mousserande vin och torkad apelsin"
+     }
     ]
    ]
   },
@@ -276,7 +281,12 @@
       "sv": "Glögg Tonic"
      },
      "130 kr",
-     ""
+     {
+      "da": "Wild Gløgg, tonic og tørret appelsin",
+      "en": "Wild Gløgg (Danish mulled wine), tonic and dried orange",
+      "de": "Wild Gløgg (dänischer Glühwein), Tonic und getrocknete Orange",
+      "sv": "Wild Glögg, tonic och torkad apelsin"
+     }
     ],
     [
      "Born Bramble",
@@ -329,34 +339,19 @@
    },
    "items": [
     [
-     "Svaneke Bingo Gringo",
-     "75 kr",
-     "LOCAL"
-    ],
-    [
      "Svaneke Classic",
      "75 kr",
      "LOCAL"
     ],
     [
-     "Svaneke Juicy Island IPA",
+     "Svaneke Julebryg",
      "75 kr",
-     {
-      "da": "Humlet og frugtig",
-      "en": "Hoppy and fruity",
-      "de": "Hopfig und fruchtig",
-      "sv": "Humlig och fruktig"
-     }
+     "LOCAL"
     ],
     [
-     "Beer Here Season",
-     "85 kr",
-     {
-      "da": "Spørg tjeneren om den aktuelle årstidsøl",
-      "en": "Ask your server about the current seasonal beer",
-      "de": "Fragen Sie Ihre Bedienung nach dem aktuellen Saisonbier",
-      "sv": "Fråga personalen om den aktuella säsongsölen"
-     }
+     "Svaneke Mørk Guld",
+     "75 kr",
+     "LOCAL"
     ],
     [
      "Don't Worry Pale Ale",

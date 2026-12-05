@@ -40,8 +40,8 @@
    "seo_title": "Café i Gudhjem: kaffe og cappuccino ved havnen | Jylkat",
    "excerpt": "Vi har fået ny kaffemaskine og nye kaffebønner. Kom forbi til cappuccino, café latte og espresso med udsigt til havet.",
    "desc": "Jylkat ved Gudhjem Havn har fået ny espressomaskine og kaffe fra Coffee by Storm. Cappuccino, café latte og espresso i det lune telt med havudsigt.",
-   "img": "/media/2026/11/juletelt-2026-havudsigt-bred.jpg",
-   "alt": "Bord i teltet på Jylkat med udsigt til havet ved Gudhjem Havn",
+   "img": "/media/2026/12/jylkat-kaffemaskine.jpg",
+   "alt": "Kaffemaskinen hos Jylkat ved Gudhjem Havn med Jylkat Bar på skærmen",
    "body": [
     [
      "p",
@@ -60,6 +60,11 @@
      "Maskinen er en <a href=\"https://coffeebystorm.dk/project/eversys-legacy\">Eversys Legacy</a>. Den maler bønnerne friskt til hver eneste kop med to kværne af keramik og justerer selv malingen, så kaffen smager ens, uanset om du kommer til frokost eller sidst på aftenen. Mælken skummes automatisk, så du får det samme fine skum på din cappuccino hver gang."
     ],
     [
+     "img",
+     "/media/2026/12/jylkat-kaffemaskine-hel.jpg",
+     "Eversys kaffemaskinen i baren hos Jylkat med kopper og glas ved siden af"
+    ],
+    [
      "h2",
      "Det kan du få"
     ],
@@ -70,6 +75,11 @@
     [
      "h2",
      "Kaffe i teltet med udsigt til havet"
+    ],
+    [
+     "img",
+     "/media/2026/11/juletelt-2026-havudsigt-bred.jpg",
+     "Bord i teltet på Jylkat med udsigt til havet ved Gudhjem Havn"
     ],
     [
      "p",

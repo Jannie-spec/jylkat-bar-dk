@@ -1,13 +1,13 @@
 {
  "slug": "",
  "title": {
-  "da": "Jylkat | Frokost, aftensmad og bar ved Gudhjem Havn",
+  "da": "Jylkat | Frokost, aftensmad, kaffe og bar ved Gudhjem Havn",
   "en": "Jylkat – bar in Gudhjem with cocktails, wine and bar food",
   "de": "Jylkat – Bar in Gudhjem mit Cocktails, Wein und Barfood",
   "sv": "Jylkat – bar i Gudhjem med cocktails, vin och barmat"
  },
  "desc": {
-  "da": "Juletelt ved Gudhjem Havn med juleanretning, Jyledog og gløgg. Åbent alle dage kl. 12 til 21 frem til 20. december. Book bord.",
+  "da": "Juletelt ved Gudhjem Havn med juleanretning, gløgg og cappuccino fra vores nye kaffemaskine. Åbent alle dage kl. 12 til 21 frem til 20. december.",
   "en": "Jylkat is a bar in Gudhjem on Bornholm with cocktails, local beer, wine and bar food. Enjoy a relaxed atmosphere and sea views close to the centre of Gudhjem.",
   "de": "Jylkat ist eine Bar in Gudhjem auf Bornholm mit Cocktails, lokalem Bier, Wein und Barfood. Entspannte Stimmung und Meerblick nahe dem Zentrum von Gudhjem.",
   "sv": "Jylkat är en bar i Gudhjem på Bornholm med cocktails, lokal öl, vin och barmat. Njut av avslappnad stämning och havsutsikt nära Gudhjems centrum."
@@ -33,10 +33,10 @@
    "sv": "Jylkat – bar & matställe i Gudhjem med havsutsikt"
   },
   "text": {
-   "da": "Jylkat ligger ved Gudhjem Havn med udsigt over vandet. Kom forbi til cocktails, gode vine, lokale øl og lidt lækkert at spise, mens solen går ned over Gudhjem.",
-   "en": "Jylkat sits at Gudhjem Harbour with a view over the water. Come by for cocktails, good wines, local beers and something tasty to eat while the sun sets over Gudhjem.",
-   "de": "Jylkat liegt am Hafen von Gudhjem mit Blick übers Wasser. Kommen Sie vorbei auf Cocktails, gute Weine, lokale Biere und einen Snack, während die Sonne über Gudhjem untergeht.",
-   "sv": "Jylkat ligger vid Gudhjem hamn med utsikt över vattnet. Kom förbi för cocktails, goda viner, lokal öl och ett gott litet matbett medan solen går ner över Gudhjem."
+   "da": "Jylkat ligger ved Gudhjem Havn med udsigt over vandet. Kom forbi til en god kop kaffe, cocktails, gode vine, lokale øl og lidt lækkert at spise, mens solen går ned over Gudhjem.",
+   "en": "Jylkat sits at Gudhjem Harbour with a view over the water. Come by for a good cup of coffee, cocktails, good wines, local beers and something tasty to eat while the sun sets over Gudhjem.",
+   "de": "Jylkat liegt am Hafen von Gudhjem mit Blick übers Wasser. Kommen Sie vorbei auf einen guten Kaffee, Cocktails, gute Weine, lokale Biere und einen Snack, während die Sonne über Gudhjem untergeht.",
+   "sv": "Jylkat ligger vid Gudhjem hamn med utsikt över vattnet. Kom förbi för en god kopp kaffe, cocktails, goda viner, lokal öl och ett gott litet matbett medan solen går ner över Gudhjem."
   },
   "btn1": {
    "da": "Book et bord",
@@ -65,10 +65,10 @@
    "sv": "Jultältet är uppe vid hamnen"
   },
   "text": {
-   "da": "Vi har åbent alle dage kl. 12 til 21 frem til 20. december. Kom ind i varmen med juleanretning, gløgg og udsigt til bølgerne ved molen. Book gerne bord.",
-   "en": "We're open every day from 12 noon to 9 pm until 20 December. Come in from the cold for a Christmas platter, mulled wine and a view of the waves by the pier. Feel free to book a table.",
-   "de": "Wir haben bis zum 20. Dezember täglich von 12 bis 21 Uhr geöffnet. Kommen Sie ins Warme zu Weihnachtsplatte, Glühwein und Blick auf die Wellen an der Mole. Reservieren Sie gern einen Tisch.",
-   "sv": "Vi har öppet alla dagar kl. 12 till 21 fram till 20 december. Kom in i värmen med julanrättning, glögg och utsikt över vågorna vid piren. Boka gärna bord."
+   "da": "Vi har åbent alle dage kl. 12 til 21 frem til 20. december. Kom ind i varmen med juleanretning, gløgg, en cappuccino fra vores nye kaffemaskine og udsigt til bølgerne ved molen. Book gerne bord.",
+   "en": "We're open every day from 12 noon to 9 pm until 20 December. Come in from the cold for a Christmas platter, mulled wine, a cappuccino from our new coffee machine and a view of the waves by the pier. Feel free to book a table.",
+   "de": "Wir haben bis zum 20. Dezember täglich von 12 bis 21 Uhr geöffnet. Kommen Sie ins Warme zu Weihnachtsplatte, Glühwein, einem Cappuccino aus unserer neuen Kaffeemaschine und Blick auf die Wellen an der Mole. Reservieren Sie gern einen Tisch.",
+   "sv": "Vi har öppet alla dagar kl. 12 till 21 fram till 20 december. Kom in i värmen med julanrättning, glögg, en cappuccino från vår nya kaffemaskin och utsikt över vågorna vid piren. Boka gärna bord."
   },
   "btn": {
    "da": "Book bord",
@@ -161,6 +161,10 @@
    "sv": "Ring på 31 68 88 29 eller skriv till info@jylkat-bar.dk."
   },
   "links": [
+   [
+    "kaffe-i-gudhjem-cappuccino-ved-havnen",
+    "Ny kaffe ved havnen"
+   ],
    [
     "juleteltet-er-oppe-ved-havnen-i-gudhjem",
     "Juleteltet er oppe ved havnen"

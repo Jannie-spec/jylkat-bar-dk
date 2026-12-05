@@ -112,7 +112,7 @@ def local_business(lang):
         "address": {"@type": "PostalAddress", "streetAddress": "Ejnar Mikkelsensvej 14", "postalCode": "3760",
                     "addressLocality": "Gudhjem", "addressRegion": "Bornholm", "addressCountry": "DK"},
         "hasMenu": DOMAIN + path(lang, 'menukort'), "acceptsReservations": DOMAIN + path(lang, 'bordbestilling'),
-        "servesCuisine": ["Barmad", "Seafood", "Cocktails"], "priceRange": "$$",
+        "servesCuisine": ["Barmad", "Seafood", "Cocktails", "Kaffe"], "priceRange": "$$",
         "openingHoursSpecification": hrs,
         "sameAs": [COMMON['instagram'], COMMON['facebook'], COMMON['tripadvisor']],
         "parentOrganization": {"@type": "Hotel", "name": "Klippen Hotel", "url": "https://www.hotelklippen.com"}}
@@ -271,7 +271,11 @@ def menu(lang):
     ld = [{"@context": "https://schema.org", "@type": "Menu", "name": t(M['h1'], lang), "url": DOMAIN + path(lang, 'menukort'), "inLanguage": lang,
            "hasMenuSection": [{"@type": "MenuSection", "name": t(M['food_h2'], lang), "hasMenuItem": [
                {"@type": "MenuItem", "name": t(d['name'], lang), "description": t(d['p'], lang),
-                "offers": {"@type": "Offer", "price": d['price'].split()[0], "priceCurrency": "DKK"}} for d in M['food']]}]}]
+                "offers": {"@type": "Offer", "price": d['price'].split()[0], "priceCurrency": "DKK"}} for d in M['food']]}]
+           + [{"@type": "MenuSection", "name": t(c['cat'], lang), "hasMenuItem": [
+               {"@type": "MenuItem", "name": tr_wine(n, lang),
+                "offers": {"@type": "Offer", "price": pr.split()[0], "priceCurrency": "DKK"}} for n, pr, _ in c['items']]}
+              for c in M['drinks'] if 'Kaffe' in t(c['cat'], 'da')]}]
     return page(lang, 'menukort', t(M['title'], lang), t(M['desc'], lang), body, ld=ld, og_img=M['img'])
 
 

@@ -7,10 +7,10 @@
   "sv": "Meny | Jylkat Bar i Gudhjem på Bornholm"
  },
  "desc": {
-  "da": "Se menukortet hos Jylkat i Gudhjem: Jyledog, roserejer, små retter, cocktails, vin og lokale bornholmske øl. Alle retter kan også fås som take-away.",
-  "en": "See the menu at Jylkat in Gudhjem: Jyledog, rose prawns, small plates, cocktails, wine and local Bornholm beers. All dishes are also available to take away.",
-  "de": "Die Speisekarte von Jylkat in Gudhjem: Jyledog, Garnelen, kleine Gerichte, Cocktails, Wein und lokale Biere von Bornholm. Alle Gerichte auch zum Mitnehmen.",
-  "sv": "Se menyn hos Jylkat i Gudhjem: Jyledog, räkor, små rätter, cocktails, vin och lokal öl från Bornholm. Alla rätter finns också som take-away."
+  "da": "Se menukortet hos Jylkat i Gudhjem: Jyledog, roserejer, små retter, cocktails, vin, lokale bornholmske øl og cappuccino. Alle retter kan også fås som take-away.",
+  "en": "See the menu at Jylkat in Gudhjem: Jyledog, rose prawns, small plates, cocktails, wine, local Bornholm beers and good coffee. All dishes are also available to take away.",
+  "de": "Die Speisekarte von Jylkat in Gudhjem: Jyledog, Garnelen, kleine Gerichte, Cocktails, Wein, lokale Biere von Bornholm und guter Kaffee. Alle Gerichte auch zum Mitnehmen.",
+  "sv": "Se menyn hos Jylkat i Gudhjem: Jyledog, räkor, små rätter, cocktails, vin, lokal öl från Bornholm och gott kaffe. Alla rätter finns också som take-away."
  },
  "kicker": {
   "da": "MENUKORT",
@@ -25,10 +25,10 @@
   "sv": "Meny hos Jylkat"
  },
  "intro": {
-  "da": "Vores menukort skifter med sæsonen og byder på små retter, snacks, cocktails, vin og lokale bornholmske øl. Alle cocktails blandes i baren efter bestilling. Priser er inklusive moms.",
-  "en": "Our menu changes with the season and offers small plates, snacks, cocktails, wine and local Bornholm beers. All cocktails are mixed in the bar to order. Prices include VAT.",
-  "de": "Unsere Karte wechselt mit der Saison und bietet kleine Gerichte, Snacks, Cocktails, Wein und lokale bornholmische Biere. Alle Cocktails werden auf Bestellung an der Bar gemixt. Preise inklusive Mehrwertsteuer.",
-  "sv": "Vår meny ändras efter säsong och bjuder på små rätter, snacks, cocktails, vin och lokal öl från Bornholm. Alla cocktails blandas i baren vid beställning. Priserna är inklusive moms."
+  "da": "Vores menukort skifter med sæsonen og byder på små retter, snacks, cocktails, vin og lokale bornholmske øl. Alle cocktails blandes i baren efter bestilling. Priser er inklusive moms. Kaffen laver vi på en Eversys espressomaskine med bønner fra Coffee by Storm.",
+  "en": "Our menu changes with the season and offers small plates, snacks, cocktails, wine and local Bornholm beers. All cocktails are mixed in the bar to order. Prices include VAT. Our coffee is made on an Eversys espresso machine with beans from Coffee by Storm.",
+  "de": "Unsere Karte wechselt mit der Saison und bietet kleine Gerichte, Snacks, Cocktails, Wein und lokale bornholmische Biere. Alle Cocktails werden auf Bestellung an der Bar gemixt. Preise inklusive Mehrwertsteuer. Unseren Kaffee bereiten wir mit einer Eversys Espressomaschine und Bohnen von Coffee by Storm zu.",
+  "sv": "Vår meny ändras efter säsong och bjuder på små rätter, snacks, cocktails, vin och lokal öl från Bornholm. Alla cocktails blandas i baren vid beställning. Priserna är inklusive moms. Kaffet gör vi på en Eversys espressomaskin med bönor från Coffee by Storm."
  },
  "img": "/media/2026/09/crevette20rose20og20brC3B8d205.0-scaled.jpg",
  "alt": {
@@ -627,10 +627,10 @@
   },
   {
    "cat": {
-    "da": "Varme drikke",
-    "en": "Hot drinks",
-    "de": "Heiße Getränke",
-    "sv": "Varma drycker"
+    "da": "Kaffe og varme drikke",
+    "en": "Coffee and hot drinks",
+    "de": "Kaffee und heiße Getränke",
+    "sv": "Kaffe och varma drycker"
    },
    "items": [
     [

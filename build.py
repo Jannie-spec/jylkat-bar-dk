@@ -338,6 +338,7 @@ def booking(lang):
     B = BOOK
     F = B['fields']
     fs = ''.join([
+        f'<div class="full msg"><strong>{e(t(B["note_h"], lang))}</strong><br>{e(t(B["note"], lang))}</div>',
         field('full_name', 'text', t(F['full_name'], lang), True),
         field('phone', 'tel', t(F['phone'], lang), True),
         field('submitter_email', 'email', t(F['email'], lang), True),

@@ -26,16 +26,11 @@
   var d = document.querySelector('input[type="date"][name="date"]');
   if (d) d.min = today;
 
-  // Bordbestilling: krydset "kun drinks eller musikbingo" viser forklaringen og skifter knap- og tak-tekst.
+  // Bordbestilling: krydset "kun drinks eller musikbingo" viser forklaringen. Knap og tak-tekst er de samme som altid (vi sender en bekræftelse).
   var dc = document.querySelector('input[type="checkbox"][name="drinks_only"]');
   if (dc) {
-    var df = dc.form, dbtn = df.querySelector('button[type="submit"]'), dok = df.querySelector('[data-ok]'), dnote = df.querySelector('[data-drinks-note]');
-    var btn0 = dbtn.textContent, ok0 = dok.textContent;
-    dc.addEventListener('change', function () {
-      dnote.hidden = !dc.checked;
-      dbtn.textContent = dc.checked ? dc.dataset.submit : btn0;
-      dok.textContent = dc.checked ? dc.dataset.thanks : ok0;
-    });
+    var dnote = dc.form.querySelector('[data-drinks-note]');
+    dc.addEventListener('change', function () { dnote.hidden = !dc.checked; });
   }
 
   // Formularerne sendes af send.php som mail til Zendesk (samme sted og samme opbygning som før).

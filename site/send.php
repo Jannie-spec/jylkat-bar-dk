@@ -80,7 +80,7 @@ $drinksOnly = ($kind === 'Bordbestilling' && ($_POST['drinks_only'] ?? '') === '
 if ($drinksOnly) {
   $F['subject'] = 'KUN DRINKS/BINGO: {full_name} kommer {date} kl. {time}';
   $F['intro']   = "KUN DRINKS ELLER MUSIKBINGO, UDEN MAD\n\nGæsten har sat kryds i \"Vi kommer kun til drinks eller musikbingo, uden mad\". Der skal ikke holdes et bord, men find en plads til dem i baren eller et andet sted, hvor der er plads.";
-  $F['outro']   = "Send gæsten et kort svar: I er skrevet op, vi holder ikke et bord, men finder en plads til jer.\n\nSendt via bordbestillingsformularen på jylkat-bar.dk";
+  $F['outro']   = "Send gæsten en bekræftelse som altid, og skriv at vi ikke holder et bord, men finder en plads til dem.\n\nSendt via bordbestillingsformularen på jylkat-bar.dk";
 }
 
 // Robotfælde: feltet er skjult for mennesker. Robotten får "tak", men intet sendes.

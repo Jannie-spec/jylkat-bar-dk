@@ -339,8 +339,7 @@ def booking(lang):
     F = B['fields']
     fs = ''.join([
         f'<div class="full msg"><strong>{e(t(B["note_h"], lang))}</strong><br>{e(t(B["note"], lang))}</div>',
-        f'<div class="full check"><label for="f-drinks_only"><input id="f-drinks_only" type="checkbox" name="drinks_only" value="ja"'
-        f' data-submit="{e(t(B["drinks"]["submit"], lang))}" data-thanks="{e(t(B["drinks"]["thanks"], lang))}">'
+        f'<div class="full check"><label for="f-drinks_only"><input id="f-drinks_only" type="checkbox" name="drinks_only" value="ja">'
         f' {e(t(B["drinks"]["label"], lang))}</label></div>',
         f'<div class="full msg" data-drinks-note hidden>{e(t(B["drinks"]["note"], lang))}</div>',
         field('full_name', 'text', t(F['full_name'], lang), True),

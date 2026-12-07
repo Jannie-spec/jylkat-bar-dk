@@ -11,7 +11,9 @@
   });
 
   // Julefrokost: skjul datoer der er overstået, og lad datoknapperne udfylde "Ønsket dato".
-  var today = new Date().toISOString().slice(0, 10);
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+  var now = new Date();
+  var today = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate()); // lokal dato, ikke UTC
   document.querySelectorAll('[data-iso]').forEach(function (el) {
     if (el.dataset.iso < today) el.remove();
   });
@@ -24,7 +26,27 @@
 
   // Bordbestilling: ikke datoer i fortiden.
   var d = document.querySelector('input[type="date"][name="date"]');
-  if (d) d.min = today;
+  if (d) {
+    d.min = today;
+    // Lukkede perioder (fx vinterpausen) kan ikke vælges, og i dag kan man ikke vælge et tidspunkt, der er gået.
+    var closed = [];
+    try { closed = JSON.parse(d.dataset.closed || '[]'); } catch (x) {}
+    var tsel = d.form.querySelector('select[name="time"]');
+    var cnote = d.form.querySelector('[data-closed-note]');
+    var checkDate = function () {
+      var v = d.value, msg = '';
+      closed.forEach(function (p) { if (v && v >= p.from && v <= p.to) msg = p.msg; });
+      d.setCustomValidity(msg);
+      if (cnote) { cnote.textContent = msg; cnote.hidden = !msg; }
+      if (tsel) {
+        var n = new Date(), hm = pad(n.getHours()) + ':' + pad(n.getMinutes());
+        Array.prototype.forEach.call(tsel.options, function (o) { o.disabled = !!o.value && v === today && o.value <= hm; });
+        if (tsel.selectedIndex > 0 && tsel.options[tsel.selectedIndex].disabled) tsel.value = '';
+      }
+    };
+    d.addEventListener('change', checkDate);
+    d.addEventListener('input', checkDate);
+  }
 
   // Bordbestilling: krydset "kun drinks eller musikbingo" viser forklaringen. Knap og tak-tekst er de samme som altid (vi sender en bekræftelse).
   var dc = document.querySelector('input[type="checkbox"][name="drinks_only"]');

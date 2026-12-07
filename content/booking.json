@@ -13,12 +13,17 @@
   "label": {"da":"Vi kommer kun til drinks eller musikbingo, uden mad","en":"We're only coming for drinks or music bingo, no food","de":"Wir kommen nur auf einen Drink oder zum Musikbingo, ohne Essen","sv":"Vi kommer bara för drinkar eller musikbingo, utan mat"},
   "note": {"da":"Dejligt, I er velkomne. Vi holder ikke et bord til jer, for bordene er til gæster, der spiser. Men vi finder en plads til jer i baren eller et andet sted, hvor der er plads. Er der rigtig fyldt, gør vi vores bedste.","en":"Lovely, you're very welcome. We won't hold a table for you, as the tables are for guests who are eating. But we'll find you a spot at the bar or somewhere else with room. If it's really busy, we'll do our best.","de":"Schön, Sie sind herzlich willkommen. Wir halten keinen Tisch für Sie frei, denn die Tische sind für Gäste, die essen. Aber wir finden einen Platz für Sie an der Bar oder woanders, wo Platz ist. Wenn es richtig voll ist, tun wir unser Bestes.","sv":"Vad roligt, ni är välkomna. Vi håller inget bord åt er, för borden är till gäster som äter. Men vi hittar en plats åt er i baren eller någon annanstans där det finns plats. Är det riktigt fullt gör vi vårt bästa."}
  },
+ "times": {"first":"12:00","last":"20:00","step":30},
+ "closed": [
+  {"from":"2026-12-21","to":"2027-03-18","msg":{"da":"Jylkat holder vinterpause fra 21. december. Vi åbner igen fredag den 19. marts 2027.","en":"Jylkat is closed for the winter from 21 December. We reopen on Friday 19 March 2027.","de":"Jylkat macht ab dem 21. Dezember Winterpause. Wir öffnen wieder am Freitag, 19. März 2027.","sv":"Jylkat har vinteruppehåll från 21 december. Vi öppnar igen fredag 19 mars 2027."}}
+ ],
  "fields": {
   "full_name": {"da":"Navn","en":"Name","de":"Name","sv":"Namn"},
   "phone": {"da":"Telefon","en":"Phone","de":"Telefon","sv":"Telefon"},
   "email": {"da":"Email","en":"Email","de":"E-Mail","sv":"E-post"},
   "date": {"da":"Dato","en":"Date","de":"Datum","sv":"Datum"},
   "time": {"da":"Tidspunkt","en":"Time","de":"Uhrzeit","sv":"Tid"},
+  "time_ph": {"da":"Vælg tidspunkt","en":"Choose a time","de":"Uhrzeit wählen","sv":"Välj tid"},
   "guests": {"da":"Antal personer","en":"Number of guests","de":"Anzahl der Personen","sv":"Antal personer"},
   "message": {"da":"Besked (valgfrit)","en":"Message (optional)","de":"Nachricht (optional)","sv":"Meddelande (valfritt)"},
   "message_ph": {"da":"Fx allergier, særlige ønsker eller anledning","en":"E.g. allergies, special requests or occasion","de":"Z. B. Allergien, besondere Wünsche oder Anlass","sv":"T.ex. allergier, särskilda önskemål eller anledning"},

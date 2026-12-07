@@ -8,6 +8,9 @@ const FROM      = 'info@jylkat-bar.dk';
 const FROM_NAME = 'Jylkat hjemmeside';
 const MAX_PER_HOUR = 10;   // pr. IP-adresse
 
+// Bordbestilling: tidspunkter og lukkede perioder. build.py skriver linjen ud fra content/booking.json.
+$BOOKING = ['first' => '12:00', 'last' => '20:00', 'step' => 30, 'closed' => [['2026-12-21', '2027-03-18']]]; // bygges fra content/booking.json
+
 $FORMS = [
   'Bordbestilling' => [
     'subject' => 'Ny bordbestilling fra {full_name}',
@@ -104,6 +107,23 @@ foreach ($F['fields'] as $name => $label) $v[$name] = clean($_POST[$name] ?? '',
 foreach ($F['required'] as $name) if ($v[$name] === '') done(false, 'missing', 400);
 $email = $v['submitter_email'];
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) done(false, 'email', 400);
+
+// Bordbestilling kun i åbningstiden: ikke en dag der er gået, ikke i en lukket periode, kun de faste tidspunkter.
+function booking_problem($date, $time, $B) {
+  if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $date)) return 'date';
+  $today = (new DateTime('now', new DateTimeZone('Europe/Copenhagen')))->format('Y-m-d');
+  if ($date < $today) return 'date';
+  foreach ($B['closed'] as $c) if ($date >= $c[0] && $date <= $c[1]) return 'closed';
+  if (!preg_match('/^(\d{2}):(\d{2})$/', $time, $m)) return 'time';
+  $mins = fn($s) => intval(substr($s, 0, 2)) * 60 + intval(substr($s, 3, 2));
+  $t = $mins($time);
+  if ($t < $mins($B['first']) || $t > $mins($B['last']) || ($t - $mins($B['first'])) % $B['step'] !== 0) return 'time';
+  return '';
+}
+if ($kind === 'Bordbestilling') {
+  $problem = booking_problem($v['date'], $v['time'], $BOOKING);
+  if ($problem !== '') done(false, $problem, 400);
+}
 
 $lang = $_POST['lang'] ?? 'da';
 $lines = [$F['intro'], ''];

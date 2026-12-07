@@ -334,6 +334,33 @@ def form(kind, lang, fields_html, submit, thanks, error, fid='form'):
 </form>'''
 
 
+def slot_values():
+    # Tidspunkter man kan bestille bord til (content/booking.json → times), fx 12:00, 12:30 ... 20:00.
+    T = BOOK['times']
+    hm = lambda s: int(s[:2]) * 60 + int(s[3:])
+    return [f'{m // 60:02d}:{m % 60:02d}' for m in range(hm(T['first']), hm(T['last']) + 1, T['step'])]
+
+
+def time_slots(lang):
+    # Værdien er altid 12:00 (som før i Zendesk). Visning: 12.00 på dansk og svensk, 12:00 på engelsk og tysk.
+    return [(v, v.replace(':', '.') if lang in ('da', 'sv') else v) for v in slot_values()]
+
+
+def date_field(lang):
+    # Datofeltet kender de lukkede perioder (fx vinterpausen), så site.js kan sige fra, før der sendes.
+    closed = [{'from': c['from'], 'to': c['to'], 'msg': t(c['msg'], lang)} for c in BOOK.get('closed', [])]
+    data = e(json.dumps(closed, ensure_ascii=False))
+    return (f'<div><label for="f-date">{e(t(BOOK["fields"]["date"], lang))}</label>'
+            f'<input id="f-date" type="date" name="date" data-closed="{data}" required></div>')
+
+
+def booking_rules_php():
+    # Samme regler i send.php, så bestillinger uden for åbningstiden også afvises på serveren.
+    T = BOOK['times']
+    closed = ', '.join(f"['{c['from']}', '{c['to']}']" for c in BOOK.get('closed', []))
+    return f"$BOOKING = ['first' => '{T['first']}', 'last' => '{T['last']}', 'step' => {T['step']}, 'closed' => [{closed}]]; // bygges fra content/booking.json"
+
+
 def booking(lang):
     B = BOOK
     F = B['fields']
@@ -346,8 +373,9 @@ def booking(lang):
         field('phone', 'tel', t(F['phone'], lang), True),
         field('submitter_email', 'email', t(F['email'], lang), True),
         field('guests', 'number', t(F['guests'], lang), True),
-        field('date', 'date', t(F['date'], lang), True),
-        field('time', 'time', t(F['time'], lang), True),
+        date_field(lang),
+        field('time', 'select', t(F['time'], lang), True, opts=[('', t(F['time_ph'], lang))] + time_slots(lang)),
+        '<div class="full msg" data-closed-note hidden></div>',
         field('message', 'textarea', t(F['message'], lang), False, ph=t(F['message_ph'], lang))])
     body = f'''<section class="hero short"><img class="bg" src="{img(B['img'])}" alt="{e(t(B['alt'], lang))}" fetchpriority="high">
 <div class="wrap"><p class="kicker">{e(t(B['kicker'], lang))}</p><h1>{e(t(B['h1'], lang))}</h1><p>{e(t(B['intro'], lang))}</p></div></section>
@@ -526,6 +554,11 @@ def main():
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     shutil.copytree(os.path.join(ROOT, 'site'), OUT)
+    sp = os.path.join(OUT, 'send.php')
+    php = open(sp, encoding='utf-8').read()
+    php, n = re.subn(r'^\$BOOKING = .*$', lambda m: booking_rules_php(), php, count=1, flags=re.M)
+    assert n == 1, 'send.php mangler linjen $BOOKING = ...'
+    open(sp, 'w', encoding='utf-8').write(php)
     for L in LANGS:
         for slug, fn in [('', home), ('menukort', menu), ('om-baren', about), ('galleri', gallery), ('bordbestilling', booking), ('kontakt', contact)]:
             write(outfile(L, slug), fn(L))

@@ -508,6 +508,8 @@ def restaurant():
 <div><h2>{e(R['tent_h2'])}</h2>{''.join(f'<p>{e(p)}</p>' for p in R['tent_ps'])}</div></div></section>
 <section class="sec sage"><div class="wrap grid g2" style="align-items:start"><div><h2>{e(R['info_h2'])}</h2>{info_block('da')}
 <div class="btns"><a class="btn" href="{href('da', 'bordbestilling')}">Book et bord</a></div></div>{map_block('da')}</div></section>
+<section class="sec mist"><div class="wrap narrow"><h2>{e(R['laroche_h2'])}</h2><p>{e(R['laroche_p'])}</p>
+<div class="btns"><a class="btn ghost" href="{R['laroche_url']}">{e(R['laroche_btn'])}</a></div></div></section>
 <section class="sec"><div class="wrap"><h2>{e(R['faq_h2'])}</h2><div class="grid g2" style="margin-top:24px">{faq}</div>
 <div class="btns"><a class="btn ghost" href="{R['overnight_url']}">Se Skt. Jørgens Gaard</a></div>
 <p class="small" style="margin-top:18px">{e(R['read_h2'])}: {read}</p></div></section>'''

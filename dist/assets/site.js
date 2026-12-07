@@ -26,6 +26,18 @@
   var d = document.querySelector('input[type="date"][name="date"]');
   if (d) d.min = today;
 
+  // Bordbestilling: krydset "kun drinks eller musikbingo" viser forklaringen og skifter knap- og tak-tekst.
+  var dc = document.querySelector('input[type="checkbox"][name="drinks_only"]');
+  if (dc) {
+    var df = dc.form, dbtn = df.querySelector('button[type="submit"]'), dok = df.querySelector('[data-ok]'), dnote = df.querySelector('[data-drinks-note]');
+    var btn0 = dbtn.textContent, ok0 = dok.textContent;
+    dc.addEventListener('change', function () {
+      dnote.hidden = !dc.checked;
+      dbtn.textContent = dc.checked ? dc.dataset.submit : btn0;
+      dok.textContent = dc.checked ? dc.dataset.thanks : ok0;
+    });
+  }
+
   // Formularerne sendes af send.php som mail til Zendesk (samme sted og samme opbygning som før).
   document.querySelectorAll('form[data-ajax]').forEach(function (f) {
     f.addEventListener('submit', function (ev) {
@@ -42,7 +54,7 @@
         .then(function (r) { return r.json(); })
         .then(function (j) {
           if (j && j.ok) {
-            f.querySelectorAll('input:not([type=hidden]),textarea,select').forEach(function (x) { if (x.type === 'radio') x.checked = false; else x.value = ''; });
+            f.querySelectorAll('input:not([type=hidden]),textarea,select').forEach(function (x) { if (x.type === 'radio') x.checked = false; else if (x.type !== 'checkbox') x.value = ''; });
             ok.hidden = false; ok.scrollIntoView({ block: 'center', behavior: 'smooth' });
           } else { err.hidden = false; }
         })

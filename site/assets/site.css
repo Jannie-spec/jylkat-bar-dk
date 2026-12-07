@@ -139,3 +139,5 @@ ul.stars li:before{content:"✦";position:absolute;left:0;color:var(--rust)}
 form.f input,form.f textarea,form.f select{border-radius:10px}
 .card,.dish,.post,form.f,.map{border-radius:14px;overflow:hidden}
 .photo,.wide,.gallery img,.gallery-strip img{border-radius:14px}
+form.f .check label{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:1rem;cursor:pointer;margin:0}
+form.f .check input{flex:none;width:20px;height:20px;padding:0;margin:2px 0 0;border-radius:4px;accent-color:var(--rust)}

@@ -39,7 +39,7 @@
    "title": "Nu får du rigtig god kaffe ved havnen i Gudhjem",
    "seo_title": "Café i Gudhjem: kaffe og cappuccino ved havnen | Jylkat",
    "excerpt": "Vi har fået ny kaffemaskine og nye kaffebønner. Kom forbi til cappuccino, café latte og espresso med udsigt til havet.",
-   "desc": "Jylkat ved Gudhjem Havn har fået ny espressomaskine. Cappuccino, café latte, espresso og specialkaffe i det lune telt med havudsigt.",
+   "desc": "Jylkat ved Gudhjem Havn har fået ny espressomaskine fra Coffee by Storm. Cappuccino, café latte, espresso og specialkaffe i det lune telt med havudsigt.",
    "img": "/media/2026/12/jylkat-kaffemaskine.jpg",
    "alt": "Kaffemaskinen hos Jylkat ved Gudhjem Havn med Jylkat Bar på skærmen",
    "body": [
@@ -49,11 +49,15 @@
     ],
     [
      "h2",
-     "Specialkaffe på en Eversys espressomaskine"
+     "En kaffemaskine fra en verdensmester"
     ],
     [
      "p",
-     "Maskinen er en Eversys Legacy. Den maler bønnerne friskt til hver eneste kop med to kværne af keramik og justerer selv malingen, så kaffen smager ens, uanset om du kommer til frokost eller sidst på aftenen. Mælken skummes automatisk, så du får det samme fine skum på din cappuccino hver gang."
+     "Vi har købt maskinen hos <a href=\"https://coffeebystorm.dk/\">Coffee by Storm</a>. Firmaet er grundlagt af Fritz Storm, som blev verdensmester for baristaer i 2002, og han ved om nogen, hvad der skal til for at lave en god kop kaffe."
+    ],
+    [
+     "p",
+     "Maskinen er en <a href=\"https://coffeebystorm.dk/project/eversys-legacy\">Eversys Legacy</a>. Den maler bønnerne friskt til hver eneste kop med to kværne af keramik og justerer selv malingen, så kaffen smager ens, uanset om du kommer til frokost eller sidst på aftenen. Mælken skummes automatisk, så du får det samme fine skum på din cappuccino hver gang."
     ],
     [
      "img",

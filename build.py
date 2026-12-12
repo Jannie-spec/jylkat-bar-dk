@@ -270,7 +270,7 @@ def menu(lang):
                 note = t(note, lang)
             items.append(f'<div class="mi"><div class="row"><h3>{e(tr_wine(name, lang))}</h3><span class="price">{e(price)}</span></div>' + (f'<p>{e(note)}</p>' if note else '') + '</div>')
         cats.append(f'<div class="drinkcat" id="{cid}"><h3>{e(t(c["cat"], lang))}</h3><div class="menu-list">{"".join(items)}</div></div>')
-    body = f'''<section class="sec dark pagehead"><div class="wrap"><p class="kicker" style="color:#e5e9e1">{e(t(M['kicker'], lang))}</p><h1>{e(t(M['h1'], lang))}</h1><p class="lead">{storm(t(M['intro'], lang), on_dark=True)}</p></div></section>
+    body = f'''<section class="sec dark pagehead"><div class="wrap"><p class="kicker" style="color:#e5e9e1">{e(t(M['kicker'], lang))}</p><h1>{e(t(M['h1'], lang))}</h1><p class="lead">{e(t(M['intro'], lang))}</p></div></section>
 <section class="sec sage" style="padding-bottom:0"><div class="wrap"><img class="wide" src="{img(M['img'])}" alt="{e(t(M['alt'], lang))}"></div></section>
 {xmas_html(M, lang)}<section class="sec sage"><div class="wrap"><p class="kicker">{e(t(M['food_kicker'], lang))}</p><h2>{e(t(M['food_h2'], lang))}</h2><p class="tag">{e(t(M['takeaway'], lang))}</p><div class="menu-list">{food}</div></div></section>
 <section class="sec"><div class="wrap"><p class="kicker">{e(t(M['drinks_kicker'], lang))}</p><h2>{e(t(M['drinks_h2'], lang))}</h2><nav class="tabs">{''.join(tabs)}</nav>{''.join(cats)}

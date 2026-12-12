@@ -39,7 +39,7 @@
    "title": "Nu får du rigtig god kaffe ved havnen i Gudhjem",
    "seo_title": "Café i Gudhjem: kaffe og cappuccino ved havnen | Jylkat",
    "excerpt": "Vi har fået ny kaffemaskine og nye kaffebønner. Kom forbi til cappuccino, café latte og espresso med udsigt til havet.",
-   "desc": "Jylkat ved Gudhjem Havn har fået ny espressomaskine og kaffe fra Coffee by Storm. Cappuccino, café latte og espresso i det lune telt med havudsigt.",
+   "desc": "Jylkat ved Gudhjem Havn har fået ny espressomaskine. Cappuccino, café latte, espresso og specialkaffe i det lune telt med havudsigt.",
    "img": "/media/2026/12/jylkat-kaffemaskine.jpg",
    "alt": "Kaffemaskinen hos Jylkat ved Gudhjem Havn med Jylkat Bar på skærmen",
    "body": [
@@ -49,15 +49,11 @@
     ],
     [
      "h2",
-     "En kaffemaskine fra en verdensmester"
+     "Specialkaffe på en Eversys espressomaskine"
     ],
     [
      "p",
-     "Vi har købt både maskine og kaffebønner hos <a href=\"https://coffeebystorm.dk/\">Coffee by Storm</a>. Firmaet er grundlagt af Fritz Storm, som blev verdensmester for baristaer i 2002, og han ved om nogen, hvad der skal til for at lave en god kop kaffe."
-    ],
-    [
-     "p",
-     "Maskinen er en <a href=\"https://coffeebystorm.dk/project/eversys-legacy\">Eversys Legacy</a>. Den maler bønnerne friskt til hver eneste kop med to kværne af keramik og justerer selv malingen, så kaffen smager ens, uanset om du kommer til frokost eller sidst på aftenen. Mælken skummes automatisk, så du får det samme fine skum på din cappuccino hver gang."
+     "Maskinen er en Eversys Legacy. Den maler bønnerne friskt til hver eneste kop med to kværne af keramik og justerer selv malingen, så kaffen smager ens, uanset om du kommer til frokost eller sidst på aftenen. Mælken skummes automatisk, så du får det samme fine skum på din cappuccino hver gang."
     ],
     [
      "img",
@@ -277,7 +273,7 @@
    "tag": "",
    "title": "Efterårsmenuen er landet på Jylkat",
    "excerpt": "Hokkaidosuppe og Dirty Cowboy er nye på menuen, og jyldog og hummerdog er her stadig. Spis i teltet ved havnen eller tag det med hjem.",
-   "desc": "Hokkaidosuppe og Dirty Cowboy er nye på efterårsmenuen hos Jylkat i Gudhjem, og jyldog og hummerdog er her stadig. Spis i teltet ved havnen eller tag det med hjem.",
+   "desc": "Hokkaidosuppe og Dirty Cowboy er nye på efterårsmenuen hos Jylkat i Gudhjem. Spis i teltet ved havnen, eller tag maden med hjem.",
    "img": "/media/2026/09/Jyldog-scaled.jpeg",
    "alt": "Jyldog med rødløg og spiselige blomster",
    "body": [
@@ -405,7 +401,8 @@
      "p",
      "Vi har åbent hver dag kl. 12–21 i efterårsferien. Vi glæder os til at se jer på havnen."
     ]
-   ]
+   ],
+   "seo_title": "Efterårsferie på havnen i Gudhjem 11. til 18. oktober"
   },
   {
    "slug": "jylkat-bar-telt-varme-efterar-vinter",
@@ -442,7 +439,8 @@
      "p",
      "Vi glæder os til at se jer, også når det bliver koldt."
     ]
-   ]
+   ],
+   "seo_title": "Jylkat har fået telt: varmt og hyggeligt hele vinteren"
   }
  ]
 }

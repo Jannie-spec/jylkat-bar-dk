@@ -115,7 +115,7 @@ def local_business(lang):
         "servesCuisine": ["Barmad", "Seafood", "Cocktails", "Kaffe"], "priceRange": "$$",
         "openingHoursSpecification": hrs,
         "sameAs": [COMMON['instagram'], COMMON['facebook'], COMMON['tripadvisor']],
-        "parentOrganization": {"@type": "Hotel", "name": "Klippen Hotel", "url": "https://www.hotelklippen.com"}}
+        "parentOrganization": {"@type": "Organization", "name": "Klippen Hotel", "url": "https://www.hotelklippen.com"}}
 
 
 def page(lang, slug, title, desc, body, langs=LANGS, noindex=False, ld=None, og_img=None, current=None, extra_head=''):

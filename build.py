@@ -479,7 +479,7 @@ def julefrokost(slug):
 <div class="wrap"><p class="kicker">{e(P['kicker'])}</p><h1>{e(P['h1'])}</h1><p>{e(P['lead'])}</p><div class="btns"><a class="btn" href="#{fid}">Forespørg på jeres dato</a></div></div></section>
 <section class="sec mist"><div class="wrap grid g2"><img class="photo" src="{img(J[P['tent_img']])}" alt="{e(J['img_alt'])}" loading="lazy"><div><h2>{e(J['tent_h2'])}</h2><p>{e(J['tent_p'])}</p>{btn}</div></div></section>
 {lists}
-<section class="sec mist"><div class="wrap grid g2">{f'<img class="photo" src="{img(J["img_lamps"])}" alt="{e(J["img_alt"])}" loading="lazy">' if no_img == 'img_lamps' else ''}<div><h2>{e(P['menu_h2'])}</h2><ul class="stars">{''.join(f'<li>{e(d)}</li>' for d in J['dishes'])}</ul>
+<section class="sec mist"><div class="wrap grid g2"><img class="photo" src="{img(J["img_food"])}" alt="{e(J["img_food_alt"])}" loading="lazy"><div><h2>{e(P['menu_h2'])}</h2><ul class="stars">{''.join(f'<li>{e(d)}</li>' for d in J['dishes'])}</ul>
 <p><strong>{e(P['menu_price'])}</strong></p>{f'<p>{e(P["menu_note"])}</p>' if P['menu_note'] else ''}{btn}</div></div></section>
 {after}
 <section class="sec sage"><div class="wrap narrow"><h2>{e(P['overnight_h2'])}</h2><p>{e(P['overnight_p'])}</p><div class="btns"><a class="btn ghost" href="{J['overnight_url']}">Book overnatning</a></div></div></section>
@@ -498,8 +498,8 @@ def restaurant():
     if date.today().isoformat() > MENU['xmas']['until']:
         xmas = f'<section class="sec dark"><div class="wrap narrow"><h2>{e(R["winter_h2"])}</h2><p>{e(R["winter_p"])}</p></div></section>'
     else:
-        xmas = (f'<section class="sec dark"><div class="wrap narrow"><h2>{e(R["xmas_h2"])}</h2><p>{e(R["xmas_p"])}</p>'
-                f'<div class="btns"><a class="btn" href="{href("da", "julefrokost")}">{e(R["xmas_btn"])}</a></div></div></section>')
+        xmas = (f'<section class="sec dark"><div class="wrap grid g2"><img class="photo" src="{img(JUL["img_food"])}" alt="{e(JUL["img_food_alt"])}" loading="lazy"><div><h2>{e(R["xmas_h2"])}</h2><p>{e(R["xmas_p"])}</p>'
+                f'<div class="btns"><a class="btn" href="{href("da", "julefrokost")}">{e(R["xmas_btn"])}</a></div></div></div></section>')
     dishes = ''.join(f'<div class="mi"><div class="row"><h3>{e(t(d["name"], "da"))}</h3><span class="price">{d["price"]}</span></div><p>{e(t(d["p"], "da"))}</p></div>' for d in MENU['food'][:R['food_n']])
     faq = ''.join(f'<div class="card"><h3>{e(q)}</h3><p>{storm(a)}</p></div>' for q, a in R['faq'])
     read = ' · '.join(f'<a href="{href("da", "blog/" + s)}">{e(n)}</a>' for s, n in R['read'])

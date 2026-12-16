@@ -257,5 +257,7 @@
    "after_form": "Vi vender tilbage hurtigst muligt med et forslag. Ring på <a href=\"tel:+4531688829\">31 68 88 29</a> eller skriv til <a href=\"mailto:info@jylkat-bar.dk\">info@jylkat-bar.dk</a>."
   }
  },
- "until": "2026-12-20"
+ "until": "2026-12-20",
+ "img_food": "/media/2026/12/jylkat-juleanretning.jpg",
+ "img_food_alt": "Juleanretning på Jylkat i Gudhjem med sild, laks, skaldyrssalat, medister og rugbrød"
 }

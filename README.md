@@ -11,3 +11,4 @@ Kilden til hjemmesiden for Jylkat Bar i Gudhjem (statisk side, erstattede Aida 1
 - Udgivelse: et push til main bygges og lægges ud af Cloudflare Pages. (Før december 2026: filerne i `dist/` blev uploadet til one.com-webhotellet.)
 - IndexNow (Bing, Yandex m.fl.): nøglefilen `ab490467baf278ac3eeb307c13c15f66.txt` ligger i roden. Efter en opdatering kan de ændrede adresser meldes med
   `https://api.indexnow.org/indexnow?url=<adresse>&key=ab490467baf278ac3eeb307c13c15f66` (eller en POST med listen af adresser).
+- Cloudflare: Pages-projekt `jylkat-bar-dk` (https://jylkat-bar-dk.pages.dev, noindex) og zonen jylkat-bar.dk i Jannie@bybuch.com's Account. www sendes videre til jylkat-bar.dk (Redirect Rule, 301), og Cloudflare sender info@jylkat-bar.dk videre til info@hotelklippen.dk.

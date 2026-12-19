@@ -1,0 +1,34 @@
+# Henter billederne fra jylkat-bar.dk (one.com) ind i media/, så siden kan ligge hos Cloudflare Pages.
+# Kører, når media-liste.txt ændres, eller når den startes under Actions. Billeder, der allerede er i media/, hentes ikke igen.
+name: Hent billeder
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['media-liste.txt', '.github/workflows/hent-billeder.yml']
+permissions:
+  contents: write
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Hent manglende billeder
+        run: |
+          set -eu
+          mangler=0
+          while IFS= read -r p; do
+            [ -z "$p" ] && continue
+            f="media/${p#/media/}"
+            [ -f "$f" ] && continue
+            mkdir -p "$(dirname "$f")"
+            if curl -fsSL --retry 3 -o "$f" "https://jylkat-bar.dk$p"; then echo "hentet $p"; else echo "MANGLER $p"; rm -f "$f"; mangler=1; fi
+          done < media-liste.txt
+          exit $mangler
+      - name: Gem i repoet
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add media
+          git diff --cached --quiet || { git commit -m "Billeder hentet fra jylkat-bar.dk (one.com)"; git push; }

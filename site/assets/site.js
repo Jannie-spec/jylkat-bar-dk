@@ -55,7 +55,7 @@
     dc.addEventListener('change', function () { dnote.hidden = !dc.checked; });
   }
 
-  // Formularerne sendes af send.php som mail til Zendesk (samme sted og samme opbygning som før).
+  // Formularerne sendes som mail til Zendesk (samme sted og samme opbygning som før): hos Cloudflare via Postbud, på one.com via send.php.
   document.querySelectorAll('form[data-ajax]').forEach(function (f) {
     f.addEventListener('submit', function (ev) {
       ev.preventDefault();
@@ -67,7 +67,7 @@
       if (f.querySelector('[name="_hp_company"]').value) { ok.hidden = false; return; } // robot
       if (!f.reportValidity()) return;
       btn.disabled = true;
-      fetch('/send.php', { method: 'POST', body: new FormData(f), headers: { 'X-Requested-With': 'fetch' }, cache: 'no-store' })
+      fetch(f.getAttribute('action') || '/send.php', { method: 'POST', body: new FormData(f), headers: { 'X-Requested-With': 'fetch' }, cache: 'no-store' })
         .then(function (r) { return r.json(); })
         .then(function (j) {
           if (j && j.ok) {

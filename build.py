@@ -3,6 +3,7 @@
 
   python3 build.py            -> dist/      (til one.com: rene adresser som /menukort)
   python3 build.py --preview  -> preview/   (prøveversion: links til .html, billeder hentes fra jylkat-bar.dk)
+  python3 build.py --pages    -> pages/     (Cloudflare Pages: rene adresser, billeder fra media/, formularer via Postbud)
 """
 import json, os, re, shutil, sys, html
 from pathlib import Path
@@ -16,10 +17,12 @@ LANGS = ['da', 'en', 'de', 'sv']
 DOMAIN = 'https://jylkat-bar.dk'
 TEST = '--test' in sys.argv                 # skjult testmappe på serveren: /ny-side/
 PREVIEW = '--preview' in sys.argv or TEST
+PAGES = '--pages' in sys.argv               # Cloudflare Pages (fra december 2026)
 BASE = '/ny-side' if TEST else ''
-OUT = os.path.join(ROOT, 'test' if TEST else 'preview' if PREVIEW else 'dist')
-MEDIA = '' if (TEST or not PREVIEW) else DOMAIN   # billeder ligger i /media på serveren
-FORM_ACTION = '/send.php'
+OUT = os.path.join(ROOT, 'test' if TEST else 'preview' if PREVIEW else 'pages' if PAGES else 'dist')
+MEDIA = '' if (TEST or not PREVIEW) else DOMAIN   # billeder ligger i /media (på serveren, og i media/ til Cloudflare Pages)
+# Cloudflare Pages kan ikke køre PHP, så formularerne sendes til Postbud, som laver samme mail som send.php
+FORM_ACTION = 'https://support.hotelklippen.dk/api/formular/jylkat/' if PAGES else '/send.php'
 OG_LOCALE = {'da': 'da_DK', 'en': 'en_GB', 'de': 'de_DE', 'sv': 'sv_SE'}
 e = lambda s: html.escape(s or '', quote=True)
 STORM_LINK = '<a href="https://coffeebystorm.dk/"%s>Coffee by Storm</a>'
@@ -60,6 +63,8 @@ def href(lang, slug):
 
 
 def outfile(lang, slug):
+    if PAGES and lang != 'da' and not slug:
+        return lang + '.html'   # /en (uden skråstreg) som i dag; en/index.html ville give /en/
     pre = '' if lang == 'da' else lang + '/'
     return pre + (slug or 'index') + '.html'
 
@@ -564,10 +569,20 @@ def main():
         shutil.rmtree(OUT)
     shutil.copytree(os.path.join(ROOT, 'site'), OUT)
     sp = os.path.join(OUT, 'send.php')
-    php = open(sp, encoding='utf-8').read()
-    php, n = re.subn(r'^\$BOOKING = .*$', lambda m: booking_rules_php(), php, count=1, flags=re.M)
-    assert n == 1, 'send.php mangler linjen $BOOKING = ...'
-    open(sp, 'w', encoding='utf-8').write(php)
+    if PAGES:
+        # Ingen PHP og ingen .htaccess hos Cloudflare: omdirigeringer og headers står i _redirects og _headers
+        for f in ['send.php', '.htaccess']:
+            os.remove(os.path.join(OUT, f))
+        for f in ['_redirects', '_headers']:
+            shutil.copy(os.path.join(ROOT, 'cloudflare', f), os.path.join(OUT, f))
+        shutil.copytree(os.path.join(ROOT, 'media'), os.path.join(OUT, 'media'))
+    else:
+        php = open(sp, encoding='utf-8').read()
+        php, n = re.subn(r'^\$BOOKING = .*$', lambda m: booking_rules_php(), php, count=1, flags=re.M)
+        assert n == 1, 'send.php mangler linjen $BOOKING = ...'
+        open(sp, 'w', encoding='utf-8').write(php)
+    # Åbningstider og lukkede perioder til Postbud, som tjekker bordbestillinger på serveren (som send.php gjorde)
+    write('booking-regler.json', json.dumps({'times': BOOK['times'], 'closed': [{'from': c['from'], 'to': c['to']} for c in BOOK.get('closed', [])]}, ensure_ascii=False))
     for L in LANGS:
         for slug, fn in [('', home), ('menukort', menu), ('om-baren', about), ('galleri', gallery), ('bordbestilling', booking), ('kontakt', contact)]:
             write(outfile(L, slug), fn(L))

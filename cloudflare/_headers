@@ -1,0 +1,17 @@
+# Cloudflare Pages: headers fra .htaccess (one.com)
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/assets/*
+  Cache-Control: public, max-age=2592000
+
+/media/*
+  Cache-Control: public, max-age=2592000
+
+# Testadressen hos Cloudflare skal ikke findes i Google
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex

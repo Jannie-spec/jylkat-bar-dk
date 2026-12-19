@@ -1,0 +1,15 @@
+# Cloudflare Pages: omdirigeringer fra .htaccess (one.com). www -> uden www og http -> https styres i Cloudflare.
+# .html og skråstreg til sidst fjerner Cloudflare Pages selv.
+/blog/solnedgangsjazz-pa-kajen-hver-fredag-i-juli /blog 301
+/blog/solnedgangsjazz-pa-kajen-hver-fredag-i-juli/ /blog 301
+/blog/ny-saeson-nyt-cocktailkort-pa-jylkat-bar /blog 301
+/blog/ny-saeson-nyt-cocktailkort-pa-jylkat-bar/ /blog 301
+/blog/sadan-blander-vi-den-perfekte-drink-med-havudsigt /blog 301
+/blog/sadan-blander-vi-den-perfekte-drink-med-havudsigt/ /blog 301
+# Gamle Aida-adresser
+/cookiepolitik / 301
+/cookiepolitik/ / 301
+/privatlivspolitik / 301
+/privatlivspolitik/ / 301
+# Den gamle formularfil findes ikke mere (formularerne sender via Postbud)
+/send.php / 301
